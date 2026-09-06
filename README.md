@@ -1,8 +1,7 @@
 # learn-Cpp
-- im learning cpp for PESC/DESC in 8th grade :p
+## Learn  C++ for PESC/DESC in 8th grade (or 7)
 - started: 11 August 2026
-- goals : to be SEGA dev ^q^ (dream too big??)
-- focus : Strings
-- end: no
-- avg active : 2 times a week
-- 💀⭐🌂
+- end : not yet
+- focus : arrays,vector
+- gonna learn OOP too, I have time
+- 😋🤑😡
